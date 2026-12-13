@@ -23,7 +23,7 @@ public record AppProperties(
     public record Jwt(@NotBlank String secret, @NotNull Duration expiration) {
     }
 
-    public record Mail(@NotBlank String from, @NotBlank String fromName) {
+    public record Mail(@NotBlank String from, @NotBlank String fromName, @NotBlank String resendApiKey) {
     }
 
     public record Cors(@NotEmpty List<String> allowedOrigins) {
