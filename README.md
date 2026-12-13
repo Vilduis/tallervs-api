@@ -1,4 +1,4 @@
-# Motria API
+# TallerVS API
 
 API REST para la gestión de talleres mecánicos. Cada taller se registra en la
 plataforma y administra sus clientes, vehículos, técnicos y órdenes de servicio
@@ -35,13 +35,13 @@ de forma independiente: los datos de un taller nunca son visibles para otro.
 
 Requisitos: Java 25 y PostgreSQL.
 
-1. Crea la base de datos `motria_db`.
+1. Crea la base de datos `tallervs_db`.
 2. Crea un archivo `application-local.yaml` en la raíz del proyecto (no se sube al repositorio):
 
    ```yaml
    spring:
      datasource:
-       url: jdbc:postgresql://localhost:5432/motria_db
+       url: jdbc:postgresql://localhost:5432/tallervs_db
        username: postgres
        password: 'tu_contraseña'
 

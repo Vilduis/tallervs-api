@@ -6,13 +6,13 @@
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>4.1.1</version>
-		<relativePath/> <!-- lookup parent from repository -->
+		<relativePath/>
 	</parent>
-	<groupId>com.motria</groupId>
-	<artifactId>motria-api</artifactId>
+	<groupId>com.tallervs</groupId>
+	<artifactId>tallervs-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>motria-api</name>
-	<description>API REST de Motria: gestión de talleres mecánicos</description>
+	<name>tallervs-api</name>
+	<description>API REST de TallerVS: gestión de talleres mecánicos</description>
 	<properties>
 		<java.version>25</java.version>
 		<springdoc.version>3.1.1</springdoc.version>

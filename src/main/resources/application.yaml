@@ -1,13 +1,13 @@
 spring:
   application:
-    name: motria-api
+    name: tallervs-api
 
   # Valores locales (contraseñas, API keys). El archivo está en .gitignore.
   config:
     import: optional:file:./application-local.yaml
 
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/motria_db}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/tallervs_db}
     username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:}
 
@@ -59,7 +59,7 @@ app:
     expiration: ${JWT_EXPIRATION:3h}
   mail:
     from: autotaller@vilduis.com
-    from-name: Motria
+    from-name: TallerVS
   frontend-url: ${APP_FRONTEND_URL:http://localhost:5173}
   cors:
     allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:5173}
