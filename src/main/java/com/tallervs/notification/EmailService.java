@@ -27,14 +27,14 @@ public class EmailService {
     private final AppProperties properties;
     private final RestClient restClient;
 
-    public EmailService(AppProperties properties, RestClient.Builder builder) {
+    public EmailService(AppProperties properties) {
         this.properties = properties;
 
         SimpleClientHttpRequestFactory requestFactory = new SimpleClientHttpRequestFactory();
         requestFactory.setConnectTimeout(Duration.ofSeconds(5));
         requestFactory.setReadTimeout(Duration.ofSeconds(10));
 
-        this.restClient = builder
+        this.restClient = RestClient.builder()
                 .baseUrl(RESEND_URL)
                 .requestFactory(requestFactory)
                 .defaultHeader("Authorization", "Bearer " + properties.mail().resendApiKey())
